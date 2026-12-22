@@ -1,0 +1,6 @@
+clau/
+*.jks
+*.p12
+*.pem
+contrasenya*
+Solc-projecte*
